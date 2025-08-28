@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexPlay - Your Indie Game Store</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Roboto', sans-serif; }
+        body { background-color: #1b1b1b; color: #f5f5f5; }
+        header { display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; background-color: #111; }
+        header h1 { font-size: 1.8rem; color: #00d4ff; }
+        nav a { margin-left: 1.5rem; color: #f5f5f5; text-decoration: none; font-weight: 500; }
+        nav a:hover { color: #00d4ff; }
+        .hero { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 60vh; background-color: #222; text-align: center; }
+        .hero h2 { font-size: 2.5rem; margin-bottom: 1rem; color: #00d4ff; }
+        .hero p { font-size: 1.2rem; margin-bottom: 2rem; max-width: 600px; }
+        .hero button { padding: 0.8rem 2rem; font-size: 1rem; background-color: #00d4ff; border: none; border-radius: 5px; cursor: pointer; color: #111; font-weight: bold; }
+        .hero button:hover { background-color: #00a8c4; }
+        .games { display: flex; flex-wrap: wrap; justify-content: center; padding: 2rem; }
+        .game-card { background-color: #2a2a2a; width: 250px; margin: 1rem; border-radius: 10px; overflow: hidden; transition: transform 0.2s; }
+        .game-card:hover { transform: scale(1.05); }
+        .game-card img { width: 100%; height: 140px; object-fit: cover; }
+        .game-card h3 { padding: 0.5rem 1rem; font-size: 1.2rem; }
+        .game-card p { padding: 0 1rem 1rem 1rem; font-size: 0.9rem; color: #ccc; }
+        .game-card button { margin: 0 1rem 1rem 1rem; padding: 0.5rem 1rem; background-color: #00d4ff; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; color: #111; }
+        .game-card button:hover { background-color: #00a8c4; }
+        footer { text-align: center; padding: 1.5rem; background-color: #111; color: #777; margin-top: 2rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>NexPlay</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#library">Library</a>
+        <a href="#store">Store</a>
+        <a href="#account">Account</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h2>Welcome to NexPlay</h2>
+    <p>Your indie game store. Discover, download, and enjoy amazing indie games with ease.</p>
+    <button onclick="document.getElementById('store').scrollIntoView({ behavior: 'smooth' })">Browse Games</button>
+</section>
+
+<section class="games" id="store">
+    <div class="game-card">
+        <img src="https://via.placeholder.com/250x140.png?text=CargoSimulator" alt="CargoSimulator">
+        <h3>CargoSimulator</h3>
+        <p>Experience the ultimate cargo trucking simulation. Deliver goods, manage your fleet, and conquer logistics challenges!</p>
+        <button onclick="window.open('https://www.gumroad.com', '_blank')">Buy for €2.99</button>
+    </div>
+    <!-- Weitere Spiele können hier hinzugefügt werden -->
+</section>
+
+<footer>
+    &copy; 2025 NexPlay. All rights reserved.
+</footer>
+
+</body>
+</html>
